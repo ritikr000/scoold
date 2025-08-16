@@ -1,0 +1,698 @@
+2025-08-14 11:00:46,522 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 11:00:46,531 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 11:00:46,570 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/para
+2025-08-14 11:00:46,572 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/para
+2025-08-14 11:00:46,573 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/para
+2025-08-14 11:00:46,892 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/para
+2025-08-14 11:00:47,715 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 11:00:47,723 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 11:00:47,737 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/para
+2025-08-14 11:00:48,090 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 677591 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 11:00:48,092 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 11:00:48,966 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 11:00:50,607 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 2.868 seconds (process running for 5.36)
+2025-08-14 11:00:51,309 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 11:02:37,651 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 11:02:37,658 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 11:02:37,856 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:02:37,908 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:02:37,952 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:02:38,310 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:02:39,159 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 11:02:39,167 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 11:02:39,193 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:02:39,520 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 677738 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 11:02:39,521 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 11:02:40,373 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 11:02:41,972 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 2.789 seconds (process running for 5.644)
+2025-08-14 11:02:45,749 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 11:58:13,288 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 11:58:13,296 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 11:58:13,480 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:58:13,507 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:58:13,523 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:58:13,922 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:58:14,737 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 11:58:14,746 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 11:58:14,770 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 11:58:15,113 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 680523 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 11:58:15,115 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 11:58:16,106 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 11:58:17,786 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 14:09:13,539 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 14:09:13,552 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 14:09:13,823 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:09:13,882 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:09:13,917 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:09:14,466 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:09:15,553 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 14:09:15,562 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 14:09:15,585 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:09:15,878 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 687606 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 14:09:15,880 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 14:09:16,690 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 14:09:18,218 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 14:12:48,252 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 14:12:48,262 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 14:12:48,559 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:12:48,638 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:12:48,684 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:12:49,242 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:12:50,378 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 14:12:50,388 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 14:12:50,413 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: FATAL: password authentication failed for user "para"
+2025-08-14 14:12:50,755 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 687960 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 14:12:50,757 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 14:12:51,569 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 14:12:53,141 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 2.737 seconds (process running for 6.144)
+2025-08-14 14:12:56,693 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 14:53:19,594 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 14:53:19,607 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 14:53:19,657 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:19,684 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:19,687 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:19,688 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:19,689 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:19,689 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:20,164 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:20,165 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:21,469 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 14:53:21,478 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 14:53:21,491 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:21,493 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:21,839 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 722215 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 14:53:21,841 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 14:53:22,742 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 14:53:25,167 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 14:53:59,199 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 14:53:59,209 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 14:53:59,257 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:59,284 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:59,290 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:59,292 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:59,294 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:59,295 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:53:59,840 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:53:59,841 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:54:01,017 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 14:54:01,027 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 14:54:01,043 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:54:01,044 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:54:01,424 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 722381 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 14:54:01,426 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 14:54:02,355 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 14:54:04,330 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 3.284 seconds (process running for 6.702)
+2025-08-14 14:54:13,274 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 14:56:22,978 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 14:56:22,989 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 14:56:23,038 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:56:23,061 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:56:23,064 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:56:23,065 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:56:23,066 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:56:23,066 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:56:23,573 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:56:23,574 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:56:24,846 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 14:56:24,855 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 14:56:24,869 [ERROR] c.e.p.server.persistence.SqlUtils - Missing required configuration parameter "para.sql.url" for the SqlDAO
+2025-08-14 14:56:24,871 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:null
+2025-08-14 14:56:25,205 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 722655 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 14:56:25,207 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 14:56:26,064 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 14:56:27,668 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:02:30,876 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:02:30,887 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:02:30,978 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/scooldb
+2025-08-14 15:02:30,981 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/scooldb
+2025-08-14 15:02:30,984 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/scooldb
+2025-08-14 15:02:31,502 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/scooldb
+2025-08-14 15:02:32,849 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 15:02:32,857 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 15:02:32,872 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to connect to SQL database: No suitable driver found for jdbc:jdbc:postgresql://localhost:5432/scooldb
+2025-08-14 15:02:33,239 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 723247 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:02:33,241 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:02:34,187 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:02:36,208 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:04:25,433 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:04:25,441 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:04:26,155 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:04:26,244 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:04:26,247 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:04:26,321 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create a new table for appid 'para' in the SQL database [ERROR: permission denied for schema public
+  Position: 14 (Error Code: 0, SQLState: 42501)]
+2025-08-14 15:04:26,325 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:26,331 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:26,335 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:27,206 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create rows for appid 'para' in the SQL database [Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch. (Error Code: 0, SQLState: 42P01)]
+java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.GUICE$TRAMPOLINE(<generated>)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:74)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:75)
+	at com.google.inject.internal.InterceptorStackCallback.invoke(InterceptorStackCallback.java:55)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.create(<generated>)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 31 common frames omitted
+2025-08-14 15:04:27,212 [ERROR] com.erudika.para.core.utils.Para - Failed to initialize Para.
+java.lang.RuntimeException: DAO write operation failed!
+	at com.erudika.para.server.persistence.SqlUtils.throwIfNecessary(SqlUtils.java:585)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:391)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164066955,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"/rKV/k+52DdICAq382GuulO7718c9aRnDPGeYWmJag9UWE/PWD061w==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	... 20 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 26 common frames omitted
+2025-08-14 15:04:27,605 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 723477 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:04:27,607 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:04:28,659 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:04:31,114 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:04:31,116 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 15:04:31,132 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 15:04:38,711 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:04:38,718 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:04:39,101 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:04:39,171 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:04:39,173 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:04:39,216 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create a new table for appid 'para' in the SQL database [ERROR: permission denied for schema public
+  Position: 14 (Error Code: 0, SQLState: 42501)]
+2025-08-14 15:04:39,219 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:39,223 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:39,226 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:04:40,027 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create rows for appid 'para' in the SQL database [Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch. (Error Code: 0, SQLState: 42P01)]
+java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.GUICE$TRAMPOLINE(<generated>)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:74)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:75)
+	at com.google.inject.internal.InterceptorStackCallback.invoke(InterceptorStackCallback.java:55)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.create(<generated>)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 31 common frames omitted
+2025-08-14 15:04:40,038 [ERROR] com.erudika.para.core.utils.Para - Failed to initialize Para.
+java.lang.RuntimeException: DAO write operation failed!
+	at com.erudika.para.server.persistence.SqlUtils.throwIfNecessary(SqlUtils.java:585)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:391)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164079637,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"yOPEBXWyqlfvTbW0fz8IJ0J5nxpiuu+L3GhOx0IA0UZTbENl0hCKIQ==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	... 20 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 26 common frames omitted
+2025-08-14 15:04:40,750 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 723555 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:04:40,752 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:04:42,074 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:04:43,776 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 3.724 seconds (process running for 6.446)
+2025-08-14 15:05:26,691 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:05:26,692 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 15:05:26,700 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 15:05:58,695 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:05:58,708 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:05:59,370 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:05:59,473 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:05:59,476 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:05:59,538 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create a new table for appid 'para' in the SQL database [ERROR: permission denied for schema public
+  Position: 14 (Error Code: 0, SQLState: 42501)]
+2025-08-14 15:05:59,541 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:05:59,545 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:05:59,548 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:06:00,437 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create rows for appid 'para' in the SQL database [Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch. (Error Code: 0, SQLState: 42P01)]
+java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.GUICE$TRAMPOLINE(<generated>)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:74)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:75)
+	at com.google.inject.internal.InterceptorStackCallback.invoke(InterceptorStackCallback.java:55)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.create(<generated>)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 31 common frames omitted
+2025-08-14 15:06:00,442 [ERROR] com.erudika.para.core.utils.Para - Failed to initialize Para.
+java.lang.RuntimeException: DAO write operation failed!
+	at com.erudika.para.server.persistence.SqlUtils.throwIfNecessary(SqlUtils.java:585)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:391)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164160188,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"ayBF+Im+9VK4T9qaoxeFpdxd3j3iX5ynJmaHZAxu4cRJ7BFq0Kv2xA==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	... 20 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 26 common frames omitted
+2025-08-14 15:06:00,879 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 723745 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:06:00,883 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:06:01,869 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:06:03,814 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:06:03,816 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 15:06:03,831 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 15:09:11,705 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:09:11,714 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:09:12,383 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:09:12,494 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:09:12,497 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:09:12,570 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create a new table for appid 'para' in the SQL database [ERROR: permission denied for schema public
+  Position: 14 (Error Code: 0, SQLState: 42501)]
+2025-08-14 15:09:12,574 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:09:12,579 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:09:12,583 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:09:13,502 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create rows for appid 'para' in the SQL database [Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch. (Error Code: 0, SQLState: 42P01)]
+java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.GUICE$TRAMPOLINE(<generated>)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:74)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:75)
+	at com.google.inject.internal.InterceptorStackCallback.invoke(InterceptorStackCallback.java:55)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.create(<generated>)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 31 common frames omitted
+2025-08-14 15:09:13,510 [ERROR] com.erudika.para.core.utils.Para - Failed to initialize Para.
+java.lang.RuntimeException: DAO write operation failed!
+	at com.erudika.para.server.persistence.SqlUtils.throwIfNecessary(SqlUtils.java:585)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:391)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164353130,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"VhYkhhzRNFbLbOH3W+XqXkVT4Y39s+0nc3vEuClMVAyFpvdWZt2Tbw==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	... 20 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 26 common frames omitted
+2025-08-14 15:09:13,945 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 724493 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:09:13,947 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:09:14,957 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:09:16,965 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 3.444 seconds (process running for 6.653)
+2025-08-14 15:09:41,302 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:09:41,303 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 15:09:41,311 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 15:11:23,577 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:11:23,584 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:11:24,020 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:11:24,088 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:11:24,091 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:11:24,139 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create a new table for appid 'para' in the SQL database [ERROR: permission denied for schema public
+  Position: 14 (Error Code: 0, SQLState: 42501)]
+2025-08-14 15:11:24,143 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:11:24,147 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:11:24,150 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to read rows for appid 'para' in the SQL database [ERROR: relation "para" does not exist
+  Position: 31 (Error Code: 0, SQLState: 42P01)]
+2025-08-14 15:11:24,918 [ERROR] c.e.p.server.persistence.SqlUtils - Failed to create rows for appid 'para' in the SQL database [Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch. (Error Code: 0, SQLState: 42P01)]
+java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.GUICE$TRAMPOLINE(<generated>)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:74)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.google.inject.internal.InterceptorStackCallback$InterceptedMethodInvocation.proceed(InterceptorStackCallback.java:75)
+	at com.google.inject.internal.InterceptorStackCallback.invoke(InterceptorStackCallback.java:55)
+	at com.erudika.para.server.persistence.SqlDAO$$EnhancerByGuice$$1ce111.create(<generated>)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 31 common frames omitted
+2025-08-14 15:11:24,926 [ERROR] com.erudika.para.core.utils.Para - Failed to initialize Para.
+java.lang.RuntimeException: DAO write operation failed!
+	at com.erudika.para.server.persistence.SqlUtils.throwIfNecessary(SqlUtils.java:585)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:391)
+	at com.erudika.para.server.persistence.SqlDAO.create(SqlDAO.java:68)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invokeDAO(IndexAndCacheAspect.java:161)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.addToIndexOperation(IndexAndCacheAspect.java:226)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.handleIndexing(IndexAndCacheAspect.java:171)
+	at com.erudika.para.server.aop.IndexAndCacheAspect.invoke(IndexAndCacheAspect.java:138)
+	at com.erudika.para.core.App.create(App.java:1043)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:432)
+	at com.erudika.para.core.utils.Para.newApp(Para.java:406)
+	at com.erudika.para.core.utils.Para.setup(Para.java:394)
+	at com.erudika.para.server.utils.HealthUtils$1.onInitialize(HealthUtils.java:107)
+	at com.erudika.para.core.utils.Para.initialize(Para.java:114)
+	at com.erudika.para.server.ParaServer.initialize(ParaServer.java:148)
+	at com.erudika.para.server.ParaServer.builder(ParaServer.java:399)
+	at com.erudika.para.server.ParaServer.main(ParaServer.java:409)
+	at com.erudika.para.jar.Run.main(Run.java:28)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO para VALUES (('app:para'),('app'),(NULL),('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),NULL) ON CONFLICT (id) DO UPDATE SET type=('app'),creatorid=(NULL),json=('{"id":"app:para","timestamp":1755164484545,"type":"app","appid":"para","name":"para","votes":0,"version":0,"stored":true,"indexed":true,"cached":true,"sharingIndex":false,"sharingTable":false,"secret":"RI9Vi0YlUmIALaYV7l9DvyB38wOjx7cFdIpQ6Hu8WKAH9I7TKKnKog==","readOnly":false,"datatypes":{},"validationConstraints":{},"resourcePermissions":{},"active":true,"tokenValiditySec":86400,"settings":{}}'),json_updates=NULL was aborted: ERROR: relation "para" does not exist
+  Position: 13  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:186)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:591)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:886)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:910)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1778)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java)
+	at com.erudika.para.server.persistence.SqlUtils.createRows(SqlUtils.java:387)
+	... 20 common frames omitted
+Caused by: org.postgresql.util.PSQLException: ERROR: relation "para" does not exist
+  Position: 13
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2734)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2421)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:580)
+	... 26 common frames omitted
+2025-08-14 15:11:25,639 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 724754 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:11:25,642 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:11:27,020 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:11:29,140 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 4.203 seconds (process running for 6.987)
+2025-08-14 15:12:21,757 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 15:12:21,758 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 15:12:21,763 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 15:15:00,642 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 15:15:00,653 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 15:15:01,296 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 15:15:01,405 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 15:15:01,408 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 15:15:01,481 [INFO ] c.e.p.server.persistence.SqlUtils - Created SQL database table named 'para'.
+2025-08-14 15:15:02,934 [INFO ] com.erudika.para.core.utils.Para - Created root app 'para', sharingTable = false, sharingIndex = false.
+2025-08-14 15:15:02,944 [INFO ] c.e.para.server.utils.HealthUtils - Saved root app credentials to /home/ritik/scoold-para/scoold-para/para-application.conf.
+2025-08-14 15:15:03,306 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 725187 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 15:15:03,307 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 15:15:04,212 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 15:15:06,311 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 3.354 seconds (process running for 7.271)
+2025-08-14 15:15:33,034 [INFO ] c.e.para.server.utils.HealthUtils - Server is healthy.
+2025-08-14 16:10:43,742 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 16:10:43,750 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 16:10:44,156 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 16:10:44,238 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 16:10:44,241 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 16:10:45,099 [INFO ] c.e.para.server.utils.HealthUtils - Server is healthy.
+2025-08-14 16:10:45,154 [INFO ] c.e.p.server.metrics.MetricsUtils - Found root app 'para' and 0 existing child app(s).
+2025-08-14 16:10:45,507 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 733977 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 16:10:45,508 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 16:10:46,409 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 16:10:48,060 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 16:10:48,061 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 16:10:48,072 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 16:11:41,853 [INFO ] com.erudika.para.core.utils.Para - --- Para.destroy() ---
+2025-08-14 16:11:41,868 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-14 16:11:41,926 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-14 16:11:49,802 [INFO ] com.erudika.para.core.utils.Para - --- Para.initialize() [production] ---
+2025-08-14 16:11:49,807 [INFO ] c.erudika.para.core.utils.CoreUtils - Loaded new DAO, Search and Cache implementations - SqlDAO, LuceneSearch and CaffeineCache.
+2025-08-14 16:11:50,208 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-14 16:11:50,289 [INFO ] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4f3e7344
+2025-08-14 16:11:50,290 [INFO ] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-14 16:11:51,192 [INFO ] c.e.para.server.utils.HealthUtils - Server is healthy.
+2025-08-14 16:11:51,250 [INFO ] c.e.p.server.metrics.MetricsUtils - Found root app 'para' and 0 existing child app(s).
+2025-08-14 16:11:51,582 [INFO ] com.erudika.para.server.ParaServer - Starting ParaServer using Java 21.0.8 with PID 734114 (/home/ritik/scoold-para/scoold-para/para-jar-1.50.6.jar started by ritik in /home/ritik/scoold-para/scoold-para)
+2025-08-14 16:11:51,583 [INFO ] com.erudika.para.server.ParaServer - The following 1 profile is active: "production"
+2025-08-14 16:11:52,681 [INFO ] com.erudika.para.server.ParaServer - Instance #1 initialized and listening on http://localhost:8080
+2025-08-14 16:11:54,496 [INFO ] com.erudika.para.server.ParaServer - Started ParaServer in 3.243 seconds (process running for 6.039)
+2025-08-14 16:30:41,172 [INFO ] c.e.p.server.persistence.SqlUtils - Created SQL database table named 'para_scoold'.
+2025-08-14 16:30:41,175 [INFO ] com.erudika.para.core.utils.Para - Created new app 'scoold', sharingTable = false, sharingIndex = false.
+2025-08-14 16:35:03,399 [WARN ] c.e.p.server.security.SecurityUtils - Account 1866821453156978688 (scoold/dubeyashna123@gmail.com) is locked.
+2025-08-14 16:37:10,745 [WARN ] c.e.p.server.security.SecurityUtils - Account 1866821987708440576 (scoold/ritikr0008@gmail.com) is locked.

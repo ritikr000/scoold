@@ -1,0 +1,25 @@
+2025-08-14 15:25:28,965 [INFO ] com.erudika.scoold.ScooldServer - Starting ScooldServer v1.64.5 using Java 21.0.8 with PID 727168 (/home/ritik/scoold-para/scoold/scoold-1.64.5.jar started by ritik in /home/ritik/scoold-para/scoold)
+2025-08-14 15:25:28,974 [INFO ] com.erudika.scoold.ScooldServer - The following 1 profile is active: "production"
+2025-08-14 15:25:30,330 [INFO ] com.erudika.scoold.ScooldServer - Scoold server is listening on http://localhost:8000
+2025-08-14 15:25:30,591 [WARN ] com.erudika.scoold.ScooldServer - You are connected to the root Para app - this is not recommended and can be problematic. Please create a separate Para app for Scoold to connect to.
+2025-08-14 15:25:32,043 [INFO ] com.erudika.scoold.ScooldServer - Connected to Para on http://localhost:8080 with credentials for 'app:para'.
+2025-08-14 15:25:32,764 [INFO ] com.erudika.scoold.ScooldServer - Started ScooldServer in 4.293 seconds (process running for 5.481)
+2025-08-14 15:53:32,842 [ERROR] com.erudika.para.client.ParaClient - 403 - 403 - Can't authenticate user with app 'app:para' using provider 'password'. Reason: clients aren't allowed to access root app.
+2025-08-14 15:56:42,623 [ERROR] com.erudika.para.client.ParaClient - 403 - 403 - Can't authenticate user with app 'app:para' using provider 'password'. Reason: clients aren't allowed to access root app.
+2025-08-14 15:58:18,128 [ERROR] com.erudika.para.client.ParaClient - 403 - 403 - Can't authenticate user with app 'app:para' using provider 'password'. Reason: clients aren't allowed to access root app.
+2025-08-14 16:06:18,806 [ERROR] com.erudika.para.client.ParaClient - 403 - 403 - Can't authenticate user with app 'app:para' using provider 'password'. Reason: clients aren't allowed to access root app.
+2025-08-14 16:07:45,927 [WARN ] c.e.s.controllers.SigninController - Failed to send email confirmation to 'ritikr0008@gmail.com' - user has not signed in with that email yet.
+2025-08-14 16:32:03,149 [INFO ] com.erudika.scoold.ScooldServer - Starting ScooldServer v1.64.5 using Java 21.0.8 with PID 735713 (/home/ritik/scoold-para/scoold/scoold-1.64.5.jar started by ritik in /home/ritik/scoold-para/scoold)
+2025-08-14 16:32:03,159 [INFO ] com.erudika.scoold.ScooldServer - The following 1 profile is active: "production"
+2025-08-14 16:32:04,333 [INFO ] com.erudika.scoold.ScooldServer - Scoold server is listening on http://localhost:8000
+2025-08-14 16:32:04,773 [INFO ] com.erudika.scoold.ScooldServer - Connected to Para on http://localhost:8080 with credentials for 'app:scoold'.
+2025-08-14 16:32:05,454 [INFO ] com.erudika.scoold.ScooldServer - Started ScooldServer in 2.708 seconds (process running for 3.803)
+2025-08-14 16:34:18,736 [INFO ] com.erudika.scoold.ScooldServer - Starting ScooldServer v1.64.5 using Java 21.0.8 with PID 735957 (/home/ritik/scoold-para/scoold/scoold-1.64.5.jar started by ritik in /home/ritik/scoold-para/scoold)
+2025-08-14 16:34:18,743 [INFO ] com.erudika.scoold.ScooldServer - The following 1 profile is active: "production"
+2025-08-14 16:34:19,949 [INFO ] com.erudika.scoold.ScooldServer - Scoold server is listening on http://localhost:8000
+2025-08-14 16:34:20,468 [INFO ] com.erudika.scoold.ScooldServer - Connected to Para on http://localhost:8080 with credentials for 'app:scoold'.
+2025-08-14 16:34:21,373 [INFO ] com.erudika.scoold.ScooldServer - Started ScooldServer in 3.078 seconds (process running for 4.208)
+2025-08-14 16:35:03,402 [ERROR] com.erudika.para.client.ParaClient - 400 - 400 - Failed to authenticate user with 'password'. Check if user is active.
+2025-08-14 16:36:22,108 [WARN ] c.e.s.controllers.SigninController - Failed to send email confirmation to 'ritikr0008@gmail.com' - user has not signed in with that email yet.
+2025-08-14 16:37:10,747 [ERROR] com.erudika.para.client.ParaClient - 400 - 400 - Failed to authenticate user with 'password'. Check if user is active.
+2025-08-14 16:37:27,864 [INFO ] c.erudika.scoold.utils.ScooldUtils - Created new user 'ritik' with id=1866821987708440576:profile, groups=users, spaces=[scooldspace:default].
